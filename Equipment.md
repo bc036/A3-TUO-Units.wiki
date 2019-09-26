@@ -10,7 +10,7 @@
 ### Changes From Vanilla
 - New Tropic Camo
 ***
-## TUO Backpack Tropic
+## TUO Backpack
 ### Function
 - Viper Light Harness [Apex]
 ### Changes From Vanilla
