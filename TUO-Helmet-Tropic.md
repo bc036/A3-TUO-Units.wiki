@@ -1,1 +1,4 @@
-Retextured Special Purpose Helmet
+### Function
+- Special Purpose Helmet
+### Changes From Vanilla
+- Retextured
