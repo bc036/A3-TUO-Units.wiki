@@ -1,1 +1,4 @@
-Retextured Special Purpose Suit
+### Function
+- Special Purpose Suit
+### Changes From Vanilla
+- Retextured
