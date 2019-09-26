@@ -1,1 +1,3 @@
-Invisible Diving Goggles
+Diving Goggles
+### Changes from Vanilla
+- Invisible
