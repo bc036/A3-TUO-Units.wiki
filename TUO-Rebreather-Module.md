@@ -1,6 +1,6 @@
 ### Function
 - Rebreather
-### Changes from Vanilla
+### Changes From Vanilla
 - Reduced Weight
 - Removed Armor
 - Invisible
