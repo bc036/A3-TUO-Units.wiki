@@ -1,1 +1,4 @@
-Retextured Viper Light Harness
+### Function
+- Viper Light Harness
+### Changes from Vanilla
+- Retextured
