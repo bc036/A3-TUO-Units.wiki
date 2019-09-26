@@ -33,6 +33,6 @@
 ### Function
 - Rebreather
 ### Changes From Vanilla
-- Reduced Weight
+- Reduced Weight from 80 to 5
 - Removed Armor
 - Invisible
