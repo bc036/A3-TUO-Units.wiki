@@ -1,3 +1,4 @@
-Diving Goggles
+### Function
+- Diving Goggles
 ### Changes from Vanilla
 - Invisible
