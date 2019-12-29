@@ -3,18 +3,21 @@
 - Special Purpose Helmet [Apex]
 ### Changes From Vanilla
 - New Tropic Camo
+- New Arid Camo
 ***
 ## TUO Uniform
 ### Function
 - Special Purpose Suit [Apex]
 ### Changes From Vanilla
 - New Tropic Camo
+- New Arid Camo
 ***
 ## TUO Backpack
 ### Function
 - Viper Light Harness [Apex]
 ### Changes From Vanilla
 - New Tropic Camo
+- New Arid Camo
 ***
 ## TUO Extra Pockets
 ### Function
