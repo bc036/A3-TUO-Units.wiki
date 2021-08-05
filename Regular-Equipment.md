@@ -19,3 +19,17 @@
 - New Tropic Camo
 - New Arid Camo
 ***
+## TUO Assault Pack
+### Function
+- Assault Pack
+### Changes From Vanilla
+- New Tropic Camo
+- New Arid Camo
+***
+## TUO Kitbag
+### Function
+- Kitbag
+### Changes From Vanilla
+- New Tropic Camo
+- New Arid Camo
+***
