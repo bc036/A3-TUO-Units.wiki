@@ -19,3 +19,10 @@
 - Reduced Weight from 80 to 5
 - Removed Armor
 - Invisible
+## TUO Radio Pack
+### Function
+- Radio Pack [Contact]
+### Changes From Vanilla
+- New Tropic Camo
+- New Arid Camo
+***
