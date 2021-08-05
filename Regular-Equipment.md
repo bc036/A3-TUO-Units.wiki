@@ -5,3 +5,17 @@
 - New Tropic Camo
 - New Arid Camo
 ***
+## TUO Regular Vest
+### Function
+- Carrier Light
+### Changes From Vanilla
+- New Tropic Camo
+- New Arid Camo
+***
+## TUO Regular Uniform
+### Function
+- CTRG Stealth Uniform [Apex]
+### Changes From Vanilla
+- New Tropic Camo
+- New Arid Camo
+***
